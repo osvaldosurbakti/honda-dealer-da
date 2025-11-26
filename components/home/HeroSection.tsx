@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import { useState, useEffect, useRef } from 'react';
-import Button from '@/components/ui/Button';
-import { Star, Shield, Phone, MessageCircle, Award, Users } from 'lucide-react';
+import { useState, useEffect, useRef } from "react";
+import Button from "@/components/ui/Button";
+import { Star, Shield, Phone, MessageCircle, Award, Users } from "lucide-react";
 
 export default function HeroSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -18,7 +18,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 z-0">
         {/* YouTube Embed */}
         <div className="absolute inset-0">
-  <iframe
+          <iframe
             ref={videoRef}
             src="https://www.youtube.com/embed/hicwJKCSJsY?autoplay=1&mute=1&loop=1&playlist=hicwJKCSJsY&controls=0&showinfo=0&rel=0&modestbranding=1&background=1&enablejsapi=1"
             className="w-full h-full object-cover scale-105"
@@ -46,28 +46,35 @@ export default function HeroSection() {
       <div className="container mx-auto px-4 text-white relative z-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Text Content with Animations */}
-          <div className={`space-y-8 transform transition-all duration-700 ease-out ${
-            isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
-          }`}>
-
-
+          <div
+            className={`space-y-8 transform transition-all duration-700 ease-out ${
+              isVisible
+                ? "translate-y-0 opacity-100"
+                : "translate-y-10 opacity-0"
+            }`}
+          >
             {/* Main Heading with Stagger Animation */}
             <div className="space-y-6">
               <div className="overflow-hidden">
                 <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight animate-slide-up">
-                  Selamat Datang di{' '}
+                  Selamat Datang di{" "}
                   <span className="text-transparent bg-clip-text bg-linear-to-r from-yellow-400 via-yellow-300 to-yellow-200 animate-gradient bg-300%">
-                    Rendy Honda Surabaya
+                    Daffa Honda Surabaya
                   </span>
                 </h1>
               </div>
-              
+
               <div className="overflow-hidden">
                 <p className="text-xl md:text-2xl text-gray-200 leading-relaxed animate-slide-up delay-200">
-                  Temukan mobil Honda impian Anda dengan{' '}
-                  <span className="text-yellow-300 font-semibold">harga terbaik</span> dan{' '}
-                  <span className="text-yellow-300 font-semibold">pelayanan premium</span>. 
-                  Dealer resmi terpercaya di Surabaya.
+                  Temukan mobil Honda impian Anda dengan{" "}
+                  <span className="text-yellow-300 font-semibold">
+                    harga terbaik
+                  </span>{" "}
+                  dan{" "}
+                  <span className="text-yellow-300 font-semibold">
+                    pelayanan premium
+                  </span>
+                  . Dealer resmi terpercaya di Surabaya.
                 </p>
               </div>
             </div>
@@ -75,11 +82,23 @@ export default function HeroSection() {
             {/* Enhanced Features Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 animate-fade-in delay-300">
               {[
-                { icon: Shield, text: 'Garansi Resmi', color: 'text-green-400' },
-                { icon: Award, text: 'Kualitas Terbaik', color: 'text-yellow-400' },
-                { icon: Users, text: 'Pelayanan Ramah', color: 'text-blue-400' },
+                {
+                  icon: Shield,
+                  text: "Garansi Resmi",
+                  color: "text-green-400",
+                },
+                {
+                  icon: Award,
+                  text: "Kualitas Terbaik",
+                  color: "text-yellow-400",
+                },
+                {
+                  icon: Users,
+                  text: "Pelayanan Ramah",
+                  color: "text-blue-400",
+                },
               ].map((feature, index) => (
-                <div 
+                <div
                   key={feature.text}
                   className="flex items-center gap-3 text-white/90 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer group"
                   style={{ animationDelay: `${400 + index * 100}ms` }}
@@ -98,13 +117,15 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-in delay-500">
               <div className="flex flex-col sm:flex-row gap-3 flex-1">
                 <a
-                  href={`https://wa.me/6287852432636?text=${encodeURIComponent('Halo, saya tertarik dengan mobil Honda. Bisa info lebih lanjut?')}`}
+                  href={`https://wa.me/6287852432636?text=${encodeURIComponent(
+                    "Halo, saya tertarik dengan mobil Honda. Bisa info lebih lanjut?"
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 group"
                 >
-                  <Button 
-                    size="lg" 
+                  <Button
+                    size="lg"
                     variant="primary"
                     className="w-full group-hover:scale-105 transition-transform duration-300 relative overflow-hidden"
                   >
@@ -115,13 +136,10 @@ export default function HeroSection() {
                     <div className="absolute inset-0 bg-linear-to-r from-red-700 to-red-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   </Button>
                 </a>
-                
-                <a 
-                  href="tel:087852432636"
-                  className="flex-1 group"
-                >
-                  <Button 
-                    size="lg" 
+
+                <a href="tel:087852432636" className="flex-1 group">
+                  <Button
+                    size="lg"
                     variant="outline"
                     className="w-full border-white/30 text-white hover:bg-white/10 group-hover:scale-105 transition-all duration-300"
                   >

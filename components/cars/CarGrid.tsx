@@ -1,5 +1,5 @@
-import { Car } from '@/types/car';
-import CarCard from './CarCard';
+import { Car } from "@/types/car";
+import CarCard from "./CarCard";
 
 interface CarGridProps {
   cars: Car[];
@@ -27,7 +27,8 @@ export default function CarGrid({ cars, loading = false }: CarGridProps) {
           Mobil tidak ditemukan
         </h3>
         <p className="text-gray-500">
-          Coba gunakan filter yang berbeda atau hubungi Rendy untuk informasi lebih lanjut.
+          Coba gunakan filter yang berbeda atau hubungi Daffa untuk informasi
+          lebih lanjut.
         </p>
       </div>
     );

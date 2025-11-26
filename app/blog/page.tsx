@@ -1,20 +1,21 @@
-import { blogPosts, getFeaturedPosts, getRecentPosts } from '@/data/blog';
-import { blogCategories } from '@/data/blog/categories';
-import BlogGrid from '@/components/blog/BlogGrid';
-import BlogSidebar from '@/components/blog/BlogSidebar';
-import BlogCategories from '@/components/blog/BlogCategories';
-import { Metadata } from 'next';
+import { blogPosts, getFeaturedPosts, getRecentPosts } from "@/data/blog";
+import { blogCategories } from "@/data/blog/categories";
+import BlogGrid from "@/components/blog/BlogGrid";
+import BlogSidebar from "@/components/blog/BlogSidebar";
+import BlogCategories from "@/components/blog/BlogCategories";
+import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: 'Blog & Berita - Tips dan Informasi Terbaru Honda',
-  description: 'Temukan tips merawat mobil, berita terbaru Honda, promo spesial, dan review mobil di blog Rendy Honda Surabaya.',
-  keywords: 'blog honda, tips mobil, berita honda, review mobil, perawatan mobil',
+  title: "Blog & Berita - Tips dan Informasi Terbaru Honda",
+  description:
+    "Temukan tips merawat mobil, berita terbaru Honda, promo spesial, dan review mobil di blog Daffa Honda Surabaya.",
+  keywords:
+    "blog honda, tips mobil, berita honda, review mobil, perawatan mobil",
 };
 
 // HAPUS interface BlogPageProps dan searchParams
 
-export default function BlogPage() { 
-
+export default function BlogPage() {
   // Gunakan semua posts tanpa filter
   const displayedPosts = blogPosts;
   const featuredPosts = getFeaturedPosts();
@@ -29,7 +30,8 @@ export default function BlogPage() {
             Blog & Berita Honda
           </h1>
           <p className="text-xl text-red-100 max-w-2xl mx-auto">
-            Temukan tips merawat mobil, berita terbaru, promo spesial, dan informasi menarik seputar Honda
+            Temukan tips merawat mobil, berita terbaru, promo spesial, dan
+            informasi menarik seputar Honda
           </p>
         </div>
       </section>
@@ -60,11 +62,12 @@ export default function BlogPage() {
                   </h2>
                   {displayedPosts.length > 0 && (
                     <p className="text-gray-600 mt-2">
-                      {displayedPosts.length} artikel tersedia {/* HAPUS: ditemukan */}
+                      {displayedPosts.length} artikel tersedia{" "}
+                      {/* HAPUS: ditemukan */}
                     </p>
                   )}
                 </div>
-                
+
                 {/* Sort Options - BISA DIBIARKAN atau DIHAPUS */}
                 <div className="flex gap-2">
                   <select className="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-red-500">

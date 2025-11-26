@@ -59,7 +59,7 @@ export interface ContactInfo {
 
 export const contactInfo: ContactInfo = {
   dealer: {
-    name: 'Rendy Pambajeng Honda Surabaya',
+    name: 'Daffa Honda Surabaya',
     address: ' Jl. Mayjen HR. Muhammad No.2B, Putat Gede, Kec. Sukomanunggal, Surabaya, Jawa Timur',
     city: 'Surabaya',
     province: 'Jawa Timur',
@@ -70,32 +70,28 @@ export const contactInfo: ContactInfo = {
     },
   },
   phones: {
-    primary: '087852432636'
+    primary: '085755683313'
     },
   emails: {
-    primary: 'rendyhondasurabaya@gmail.com',
-    sales: 'rendyhondasurabaya@gmail.com',
-    info: 'rendyhondasurabaya@gmail.com',
+    primary: 'daffaotomotif@gmail.com',
+    sales: 'daffaotomotif@gmail.com',
+    info: 'daffaotomotif@gmail.com',
   },
   whatsapp: {
-    number: '6287852432636',
+    number: '6285755683313',
     message: 'Halo, saya tertarik dengan mobil Honda. Bisa info lebih lanjut?',
     sales: [
       {
-        name: 'Fikra Awan',
-        number: '6287852432636',
+        name: 'Daffa Honda',
+        number: '6285755683313',
         specialization: ['HR-V', 'CR-V', 'BR-V'],
-      },
-      {
-        name: 'Sales Honda 2',
-        number: '6285150655710',
-        specialization: ['Brio', 'Mobilio', 'Jazz'],
       },
     ],
   },
   socialMedia: {
-    facebook: 'https://www.facebook.com/share/1CThcKHE5Z/',
-    tiktok: '@rendyhonda',
+    facebook: 'https://www.facebook.com/share/1AQYTTepgW/?mibextid=wwXIfr',
+    tiktok: '@daffahondasurabaya',
+    instagram: 'daffahondasurabaya',
   },
   workingHours: {
     days: 'Everyday',
@@ -108,18 +104,17 @@ export const contactInfo: ContactInfo = {
   salesTeam: [
     {
       id: 'sales-1',
-      name: 'Rendy Honda',
+      name: 'Daffa Honda',
       position: 'Sales Consultant',
-      phone: '087852432636',
-      whatsapp: '6287852432636',
-      email: 'rendyhondasurabaya@gmail.com',
-      photo: '/images/sales/rendy.jpg',
+      phone: '085755683313',
+      whatsapp: '6285755683313',
+      email: 'daffaotomotif@gmail.com',
+      photo: '/images/sales/daffa.jpg',
       specialization: ['HR-V', 'CR-V', 'BR-V', 'SUV Models'],
-      experience: '5 tahun',
+      experience: '12 tahun',
       languages: ['Indonesia', 'English Basic'],
     }
   ],
-  
 };
 
 // Helper functions

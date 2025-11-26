@@ -1,9 +1,9 @@
-import { blogPosts, getPostBySlug, getRelatedPosts } from '@/data/blog';
-import BlogContent from '@/components/blog/BlogContent';
-import BlogSidebar from '@/components/blog/BlogSidebar';
-import BlogGrid from '@/components/blog/BlogGrid';
-import { notFound } from 'next/navigation';
-import { Metadata } from 'next';
+import { blogPosts, getPostBySlug, getRelatedPosts } from "@/data/blog";
+import BlogContent from "@/components/blog/BlogContent";
+import BlogSidebar from "@/components/blog/BlogSidebar";
+import BlogGrid from "@/components/blog/BlogGrid";
+import { notFound } from "next/navigation";
+import { Metadata } from "next";
 
 interface BlogDetailPageProps {
   params: Promise<{
@@ -11,14 +11,16 @@ interface BlogDetailPageProps {
   }>;
 }
 
-export async function generateMetadata({ params }: BlogDetailPageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: BlogDetailPageProps): Promise<Metadata> {
   // Unwrap params Promise
   const { slug } = await params;
   const post = getPostBySlug(slug);
-  
+
   if (!post) {
     return {
-      title: 'Artikel Tidak Ditemukan - Rendy Honda',
+      title: "Artikel Tidak Ditemukan - Daffa Honda",
     };
   }
 
@@ -36,12 +38,12 @@ export async function generateMetadata({ params }: BlogDetailPageProps): Promise
           alt: post.title,
         },
       ],
-      type: 'article',
+      type: "article",
       publishedTime: post.publishedAt,
       authors: [post.author.name],
     },
     twitter: {
-      card: 'summary_large_image',
+      card: "summary_large_image",
       title: post.title,
       description: post.excerpt,
       images: [post.featuredImage],
